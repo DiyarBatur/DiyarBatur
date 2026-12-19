@@ -10,9 +10,16 @@ I'm a software developer focused on building web and desktop applications.
 - 🗄️ I work with MySQL databases.
 - 🌱 I'm currently exploring AI and application security.
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-- **Languages:** C#, Java, Python, C, C++
-- **Web:** HTML, CSS, ASP.NET MVC 5
-- **Desktop:** Windows Forms
-- **Databases:** MySQL
+### Programming Languages
+
+![Languages](https://skillicons.dev/icons?i=cs,java,js,python,c,cpp)
+
+### Technologies & Frameworks
+
+![Technologies](https://skillicons.dev/icons?i=dotnet,html,css,bootstrap,mysql)
+
+### Tools & IDEs
+
+![Tools](https://skillicons.dev/icons?i=visualstudio,vscode,git,github)
